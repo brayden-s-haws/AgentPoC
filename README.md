@@ -201,7 +201,7 @@ some things about them that are really useful.
 - They provide a standardized protocol for tool integration, which makes it easy to add tools once you have the framework in place. And this shared protocol means you can benefit from using an 
   ecosystem of tools developed by others
 - If you are using a client that already supports them (Claude Code, VS Code extensions), you add the config and it "just" works
-- In the case of the url fetch, they handle lots of the complexity for you. For example, they automatically handle things robots.txt compliance and errors, where as if you write a function-based tool 
+- In the case of the url fetch, they handle lots of the complexity for you. For example, they automatically handle things like robots.txt compliance and errors, where as if you write a function-based tool 
   you 
   have to handle that yourself
 - They offer support for multiple languages, so you can use tools written in other languages, while you develop your agent in the language of your choice
